@@ -21,7 +21,7 @@ jobs:
       fail-fast: false
       matrix:
         # Source: https://hexdocs.pm/elixir/compatibility-and-deprecations.html#between-elixir-and-erlang-otp
-        elixir-version: [1.17, 1.18, 1.19, 1.20]
+        elixir-version: ["1.17", "1.18", "1.19", "1.20"]
         otp-version: [26, 27, 28, 29]
         lint: [lint]
         include:
